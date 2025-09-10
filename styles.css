@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  background-color: rgb(228, 228, 228);
+}
+body {
+  margin: 0;
+  font-family: "Quicksand";
+}
+
+header.nav {
+  position: sticky;
+  top: 0;
+  background-color: rgb(228, 228, 228);
+}
+header.nav {
+  margin-bottom: 50px;
+}
+header.nav {
+  width: 100%;
+  max-width: 1200px;
+  padding-block: 1rem;
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 9999;
+}
+header.nav .listnav ul {
+  padding-left: 0;
+  display: flex;
+  justify-content: center;
+  gap: 2rem 1rem;
+}
+header.nav .listnav li {
+  list-style-type: none;
+}
+header.nav .listnav li a {
+  padding: 0.5rem 1.5rem;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: black;
+  transition: all 0.2s ease-in-out;
+}
+header.nav .listnav li:hover a {
+  background-color: rgb(45, 45, 45);
+  color: white;
+  font-size: 30px;
+}
+header.nav .listnav ul {
+  flex-wrap: wrap;
+  column-gap: 0.5rem;
+}
+
+.nama {
+  margin-top: 50px;
+  margin-bottom: 270px;
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  gap: 200px;
+}
+
+.profile-pic {
+  width: 350px;
+  height: 450px;
+  position: fixed;
+  border-radius: 10%;
+  object-fit: cover;
+  position: static;
+}
+
+.line-1 {
+  position: relative;
+  padding-top: 250px;
+  top: 50%;
+  width: 2em;
+  margin: 95px;
+  border-right: 2px solid rgba(255, 255, 255, 0.75);
+  font-size: 50px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  transform: translateY(-50%);
+}
+
+.anim-typewriter {
+  animation: typewriter 1.5s steps(44) 1s 1 normal both,
+    blinkTextCursor 1s steps(44) infinite normal;
+}
+@keyframes typewriter {
+  from {
+    width: 0;
+  }
+  to {
+    width: 8.4em;
+  }
+}
+@keyframes blinkTextCursor {
+  from {
+    border-right-color: rgba(78, 70, 70, 0.75);
+  }
+  to {
+    border-right-color: rgba(255, 255, 255, 0.75);
+  }
+}
+
+.boom {
+  margin-bottom: 50px;
+}
+
+.card {
+  font-size: 15px;
+}
+.card {
+  padding-left: 40px;
+  padding-bottom: 30px;
+  border-radius: 5px;
+}
+.card {
+  margin-left: 100px;
+  margin-bottom: 20px;
+}
+
+.card {
+  color: rgba(228, 228, 228);
+  border: 2px solid rgb(45, 45, 45);
+  background-color: rgb(45, 45, 45);
+  width: 220px;
+  height: 70px;
+  overflow: hidden;
+  transition: all 2s;
+}
+
+.card:hover {
+  font-size: 22px;
+  color: rgb(45, 45, 45);
+  background-color: rgba(228, 228, 228);
+  width: 1000px;
+  height: 470px;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-top: 20px;
+  border-radius: 50px;
+}
+
+main aside {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-end: 0;
+}
+main aside .sosmed {
+  height: 100%;
+  display: flex;
+}
+main aside .sosmed ul {
+  padding: 1.5rem 1rem;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  margin: auto;
+  background-color: rgb(45, 45, 45);
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+main aside .sosmed li {
+  list-style-type: none;
+}
+main aside .sosmed li a {
+  text-decoration: none;
+  font-size: 1.5rem;
+  color: white;
+  transition: all 0.1s ease-in-out;
+}
+main aside .sosmed li a:hover {
+  color: #000000;
+}
+
+@media screen and (max-width: 1200px) {
+  main {
+    flex-flow: column nowrap;
+  }
+  main aside {
+    align-self: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  nav ul {
+    justify-content: center;
+  }
+  main aside {
+    align-self: stretch;
+  }
+}
+
+footer {
+  padding: 40px;
+  color: rgb(45, 45, 45);
+  background-color: rgba(228, 228, 228);
+  text-align: center;
+}
